@@ -1,0 +1,48 @@
+{
+    "version": 4,
+    "package": "shop-shopify",
+    "scenarios": {
+        "default": {
+            "source": {
+                "ref": "HEAD",
+                "commit": "51bf05924109e3231ff274d2a726a7be853fec09",
+                "providers": {
+                    "ShopShopifyServiceProvider.php": "347f890729c8fbe91f6e614ce24babb89f265dc4ccca7069f3d15894443bb727"
+                },
+                "configure": null
+            },
+            "disabledContributions": [],
+            "surfaces": {
+                "config-values": {
+                    "app.providers": [
+                        "Capell\\ShopShopify\\ShopShopifyServiceProvider"
+                    ]
+                },
+                "manifest-health": [
+                    [
+                        "shop-shopify.package-health",
+                        "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck"
+                    ]
+                ],
+                "tagged-consumers": {
+                    "capell.shop.capabilities": [
+                        "Capell\\ShopShopify\\Manifest\\ShopifyDraftImportContribution"
+                    ]
+                },
+                "tags": {
+                    "capell.shop.capabilities": [
+                        "Capell\\ShopShopify\\Manifest\\ShopifyDraftImportContribution"
+                    ]
+                }
+            },
+            "uninstalledSurfaces": {
+                "config-values": {
+                    "app.providers": [
+                        "Capell\\ShopShopify\\ShopShopifyServiceProvider"
+                    ]
+                }
+            },
+            "removableUninstalledSurfaces": []
+        }
+    }
+}

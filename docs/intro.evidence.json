@@ -1,0 +1,16 @@
+[
+    {
+        "claim": "A trusted operator can import a synced Shopify product as a native draft.",
+        "evidence": [
+            "src/Actions/ImportShopifyDraftAction.php",
+            "tests/Feature/DraftImportTest.php"
+        ]
+    },
+    {
+        "claim": "An exact retry returns the original draft and preserves edits in Shop.",
+        "evidence": [
+            "src/Actions/ImportShopifyDraftAction.php",
+            "tests/Feature/DraftImportTest.php"
+        ]
+    }
+]

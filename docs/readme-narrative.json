@@ -1,0 +1,11 @@
+{
+    "whyItMatters": {
+        "developers": {
+            "text": "The importer reads one authorised Shopify snapshot. It creates the native draft, variants and exact prices in one Shop transaction with a permanent source identity.",
+            "evidence": [
+                "src/Actions/ImportShopifyDraftAction.php",
+                "tests/Feature/DraftImportTest.php"
+            ]
+        }
+    }
+}

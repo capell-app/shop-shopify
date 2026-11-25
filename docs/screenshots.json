@@ -1,0 +1,13 @@
+{
+    "package": "shop-shopify",
+    "composerName": "capell-app/shop-shopify",
+    "generatedFor": "shared-capell-screenshot-runner",
+    "provenancePolicy": "runner-only-v1",
+    "requiresInstalledPackage": true,
+    "auditStatus": "visual-exempt",
+    "auditPolicy": "headless-no-visual-claims-v1",
+    "auditReason": "Shop Shopify is an importer action with no admin or public rendering surface. The draft it creates is shown by the Shop screens that own drafts.",
+    "outputDirectory": "packages/shop-shopify/docs/screenshots",
+    "entries": [],
+    "notes": "No package-owned visual surface is claimed."
+}

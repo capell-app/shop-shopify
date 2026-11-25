@@ -1,0 +1,128 @@
+{
+    "manifest-version": 3,
+    "kind": "package",
+    "capellApiVersion": "^1.0",
+    "version": "1.x-dev",
+    "product": {
+        "group": "Capell Commerce",
+        "tier": "premium",
+        "bundle": "commerce"
+    },
+    "commands": {
+        "install": null,
+        "setup": null,
+        "demo": null,
+        "doctor": null
+    },
+    "actions": {},
+    "settings": [],
+    "permissions": [],
+    "capabilities": ["provider-adapters"],
+    "contributionTraceability": {
+        "deferredContributions": []
+    },
+    "name": "capell-app/shop-shopify",
+    "slug": "shop-shopify",
+    "displayName": "Shop Shopify",
+    "description": "Import synced Shopify products into Shop drafts.",
+    "namespace": "Capell\\ShopShopify",
+    "surfaces": ["shared"],
+    "dependencies": {
+        "requires": [
+            "capell-app/core",
+            "capell-app/shop",
+            "capell-app/shopify-commerce"
+        ],
+        "supports": [],
+        "conflicts": []
+    },
+    "providers": {
+        "metadata": [],
+        "install": [],
+        "runtime": ["Capell\\ShopShopify\\ShopShopifyServiceProvider"],
+        "admin": [],
+        "frontend": []
+    },
+    "contributes": [
+        {
+            "type": "health-check",
+            "class": "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck"
+        },
+        {
+            "type": "configurator",
+            "class": "Capell\\ShopShopify\\Manifest\\ShopifyDraftImportContribution",
+            "key": "capell-app.shop-shopify.draft-import",
+            "providerBucket": "runtime"
+        }
+    ],
+    "database": {
+        "migrations": false,
+        "settings": false,
+        "requiredTables": []
+    },
+    "security": {
+        "riskTier": "low",
+        "publicSurface": {
+            "routeNames": [],
+            "auth": "none",
+            "csrfExemptRoutes": [],
+            "signedRoutes": [],
+            "tokenizedRoutes": [],
+            "webhookRoutes": [],
+            "throttledRoutes": []
+        },
+        "sensitiveData": {
+            "encryptedFields": [],
+            "hashedTokenFields": [],
+            "redactedOutputClasses": [],
+            "plaintextJustifications": []
+        },
+        "publicOutput": {
+            "cacheSafe": true,
+            "forbidAuthoringSurface": true,
+            "forbidSecrets": true,
+            "forbidPublicBladeQueries": true
+        },
+        "externalHttpClients": {
+            "requiresTimeouts": false,
+            "requiresSecretRedaction": false,
+            "clients": []
+        },
+        "adminSurface": {
+            "authorization": "none",
+            "permissions": []
+        }
+    },
+    "performance": {
+        "frontendRenderBudgetMs": 0,
+        "adminQueryBudget": 0,
+        "cacheTags": [],
+        "cacheSafety": {
+            "cacheable": false,
+            "variesBy": [],
+            "sensitiveOutput": false,
+            "invalidationSources": [],
+            "queueInvalidation": false
+        }
+    },
+    "healthChecks": [
+        {
+            "key": "shop-shopify.package-health",
+            "label": "Shop Shopify routes, tables and Shop capabilities are loaded.",
+            "class": "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck",
+            "severity": "critical",
+            "surface": "shared"
+        }
+    ],
+    "commercial": {
+        "proposedLicense": "paid",
+        "requestedCertification": "first-party",
+        "supportPolicy": "priority",
+        "privateDocsRequested": true
+    },
+    "marketplace": {
+        "summary": "Import synced Shopify products into Shop drafts.",
+        "screenshots": [],
+        "categories": ["commerce"]
+    }
+}
