@@ -2,7 +2,7 @@
     "manifest-version": 3,
     "kind": "package",
     "capellApiVersion": "^1.0",
-    "version": "1.x-dev",
+    "version": "1.0.0",
     "launchStatus": "preview",
     "product": {
         "group": "Capell Commerce",
@@ -123,6 +123,24 @@
     },
     "marketplace": {
         "summary": "Import synced Shopify products into Shop drafts.",
+        "faq": [
+            {
+                "question": "What do I need before I can import a Shopify product?",
+                "answer": "You need Shop 1.x from 1.0.10 and Shopify Commerce 1.x from 1.1.5. The Shop Store must be linked to the site with the active Shopify connection. The connection needs a verified currency and a synced snapshot of the active product. Supply the product's Shopify ID and the target Shop price list when you import it."
+            },
+            {
+                "question": "What does the importer copy into Shop?",
+                "answer": "It creates one Shop product draft with the Shopify title and handle, copies variant titles, generates Shop SKUs and adds prices to the chosen price list. The product starts as a draft for you to review and publish in Shop."
+            },
+            {
+                "question": "Does the importer convert prices to my Shop currency?",
+                "answer": "No. The import accepts GBP, EUR or USD and requires the Shop currency to match the connection's verified currency and every variant price. A stale price, a price that needs rounding to two decimal places or a product without variants stops the whole import. So does a handle or SKU that an existing Shop product already uses."
+            },
+            {
+                "question": "Will importing the same product again overwrite my edits?",
+                "answer": "Repeating an identical import returns the original Shop draft with your edits intact. If the Shopify product or the import settings have changed since the first import, such as a price, title, variant or target price list, Shop reports a conflict and keeps your edits."
+            }
+        ],
         "screenshots": [],
         "categories": ["commerce"]
     }
