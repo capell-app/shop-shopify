@@ -5,9 +5,9 @@
         "default": {
             "source": {
                 "ref": "HEAD",
-                "commit": "51bf05924109e3231ff274d2a726a7be853fec09",
+                "commit": "576103c252ea2a21c576d00c515c0918fe9d635b",
                 "providers": {
-                    "ShopShopifyServiceProvider.php": "347f890729c8fbe91f6e614ce24babb89f265dc4ccca7069f3d15894443bb727"
+                    "ShopShopifyServiceProvider.php": "c8bcce03e8e0360172e25620e8971ca413fae60ead84d6b58614294431b2c635"
                 },
                 "configure": null
             },
@@ -23,17 +23,7 @@
                         "shop-shopify.package-health",
                         "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck"
                     ]
-                ],
-                "tagged-consumers": {
-                    "capell.shop.capabilities": [
-                        "Capell\\ShopShopify\\Manifest\\ShopifyDraftImportContribution"
-                    ]
-                },
-                "tags": {
-                    "capell.shop.capabilities": [
-                        "Capell\\ShopShopify\\Manifest\\ShopifyDraftImportContribution"
-                    ]
-                }
+                ]
             },
             "uninstalledSurfaces": {
                 "config-values": {

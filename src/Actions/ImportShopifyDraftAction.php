@@ -7,7 +7,6 @@ namespace Capell\ShopShopify\Actions;
 use Capell\Shop\Actions\CreatePriceAction;
 use Capell\Shop\Actions\CreateProductAction;
 use Capell\Shop\Actions\CreateProductVariantAction;
-use Capell\Shop\Contracts\ShopCatalogueCapability;
 use Capell\Shop\Contracts\ShopIdempotency;
 use Capell\Shop\Data\PriceData;
 use Capell\Shop\Data\ProductData;
@@ -26,20 +25,13 @@ use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Support\Facades\DB;
 use Lorisleiva\Actions\Concerns\AsFake;
 use Lorisleiva\Actions\Concerns\AsObject;
-use Override;
 
-final class ImportShopifyDraftAction implements ShopCatalogueCapability
+final class ImportShopifyDraftAction
 {
     use AsFake;
     use AsObject;
 
     public function __construct(private readonly ShopIdempotency $idempotency) {}
-
-    #[Override]
-    public static function contractVersion(): string
-    {
-        return '^1.0';
-    }
 
     public function handle(ImportShopifyDraftData $data): Product
     {

@@ -42,7 +42,7 @@ Docs gap: add `docs/screenshots.json` before promoting this package with visual 
 
 - Required packages: `capell-app/core`, `capell-app/shop`, `capell-app/shopify-commerce`.
 - Admin navigation: no admin page or resource contribution is declared.
-- Admin/editor extensions: `configurator: ShopifyDraftImportContribution`.
+- Admin/editor extensions: none declared.
 - Permissions: no package permission declarations or Shield gates detected; host access rules still apply.
 - Public routes: none declared.
 - Database changes: no package migrations declared.

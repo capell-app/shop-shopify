@@ -48,12 +48,6 @@
         {
             "type": "health-check",
             "class": "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck"
-        },
-        {
-            "type": "configurator",
-            "class": "Capell\\ShopShopify\\Manifest\\ShopifyDraftImportContribution",
-            "key": "capell-app.shop-shopify.draft-import",
-            "providerBucket": "runtime"
         }
     ],
     "database": {
@@ -109,7 +103,7 @@
     "healthChecks": [
         {
             "key": "shop-shopify.package-health",
-            "label": "Shop Shopify routes, tables and Shop capabilities are loaded.",
+            "label": "Shop Shopify import tables are loaded.",
             "class": "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck",
             "severity": "critical",
             "surface": "shared"

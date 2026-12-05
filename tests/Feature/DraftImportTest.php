@@ -21,14 +21,11 @@ use Capell\Shop\Data\ShopMarketData;
 use Capell\Shop\Data\ShopStoreData;
 use Capell\Shop\Data\StoreSiteData;
 use Capell\Shop\Enums\ProductStatus;
-use Capell\Shop\Enums\ShopCapabilityType;
-use Capell\Shop\Enums\ShopOperation;
 use Capell\Shop\Exceptions\ShopDomainException;
 use Capell\Shop\Exceptions\ShopIdempotencyConflictException;
 use Capell\Shop\Models\Price;
 use Capell\Shop\Models\Product;
 use Capell\Shop\Models\ProductVariant;
-use Capell\Shop\Support\ShopCapabilityRegistry;
 use Capell\ShopifyCommerce\Enums\ShopifyConnectionStatus;
 use Capell\ShopifyCommerce\Models\ShopifyConnection;
 use Capell\ShopShopify\Actions\ImportShopifyDraftAction;
@@ -76,9 +73,6 @@ it('imports one authorised synced Shopify product as a Shop draft and preserves 
         $list = CreatePriceListAction::run(new PriceListData($store, 'retail', 'Retail'));
         $context = new ShopContextData($store, 'web', $market->id, 'GBP', (string) $site->getKey());
         $target = new ImportShopifyDraftData($context, $connection->id, $source->shopify_gid, $list->id);
-
-        $registrations = resolve(ShopCapabilityRegistry::class)->for(ShopCapabilityType::CatalogueImporter, $context, ShopOperation::Catalogue);
-        expect(array_column($registrations, 'key'))->toContain('capell-app.shop-shopify.draft-import');
 
         foreach (['JPY' => '1200', 'KWD' => '12.350'] as $currency => $amount) {
             AllowMarketCurrencyAction::run(new MarketCurrencyData($store, $market->id, $currency));

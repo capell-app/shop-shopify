@@ -31,7 +31,6 @@ Shop Shopify is an **Available** Capell package in the **Capell Commerce** produ
 
 ### Manifest contributions
 
-- `configurator: Capell\ShopShopify\Manifest\ShopifyDraftImportContribution`
 - `health-check: Capell\ShopShopify\Health\ShopShopifyHealthCheck`
 
 ### Health checks
@@ -41,6 +40,6 @@ Shop Shopify is an **Available** Capell package in the **Capell Commerce** produ
 
 ## Data Model
 
-This package has no schema impact. It extends Capell through `configurator` contributions and `health-check` contributions instead of declaring package-owned tables.
+This package has no schema impact. It extends Capell through `health-check` contributions instead of declaring package-owned tables.
 
 <!-- prettier-ignore-end -->

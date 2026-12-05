@@ -6,6 +6,7 @@ namespace Capell\ShopShopify\Health;
 
 use Capell\Core\Contracts\Extensions\ChecksExtensionHealth;
 use Capell\Core\Data\Diagnostics\DoctorCheckResultData;
+use Capell\Core\Support\TableName;
 use Capell\Shop\Actions\CheckShopAdapterHealthAction;
 use Capell\Shop\Data\ShopAdapterHealthRequirementsData;
 use Illuminate\Support\Collection;
@@ -26,8 +27,15 @@ final class ShopShopifyHealthCheck implements ChecksExtensionHealth
             checkId: 'shop-shopify.package-health',
             adapterName: 'Shop Shopify',
             routeNames: [],
-            tables: [],
-            capabilityKeys: ['capell-app.shop-shopify.draft-import'],
+            tables: [
+                TableName::resolve('shop_products'),
+                TableName::resolve('shop_product_variants'),
+                TableName::resolve('shop_prices'),
+                TableName::resolve('shopify_connections'),
+                TableName::resolve('shopify_products'),
+                TableName::resolve('shopify_product_variants'),
+            ],
+            capabilityKeys: [],
         ))]);
     }
 
