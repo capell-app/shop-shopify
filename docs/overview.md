@@ -8,7 +8,7 @@ Pick a Site linked to the target Store and the price list you want to use. Shop 
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/shop-shopify).
 - **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/shop-shopify).
-- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.78`, `capell-app/shop ^1.0.10`, `capell-app/shopify-commerce ^1.1.5`, `lorisleiva/laravel-actions ^2.8`, `spatie/laravel-package-tools ^1.14.1`.
+- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/shop ^1.0.10`, `capell-app/shopify-commerce ^1.1.5`, `lorisleiva/laravel-actions ^2.8`, `spatie/laravel-package-tools ^1.14.1`.
 - **Install:** `composer require capell-app/shop-shopify:@beta`.
 
 ## Quick Start
@@ -26,7 +26,7 @@ This extension works without configuration. There is nothing to set after instal
 
 ## Limits And Pitfalls
 
-- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.78`, `capell-app/shop ^1.0.10`, `capell-app/shopify-commerce ^1.1.5`.
+- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.87`, `capell-app/shop ^1.0.10`, `capell-app/shopify-commerce ^1.1.5`.
 
 ## Screens And Workflow
 

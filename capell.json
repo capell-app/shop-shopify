@@ -50,6 +50,9 @@
             "class": "Capell\\ShopShopify\\Health\\ShopShopifyHealthCheck"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
