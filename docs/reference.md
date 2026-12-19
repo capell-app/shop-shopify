@@ -9,7 +9,7 @@ Developer reference for `capell-app/shop-shopify`. Start with the [README](../RE
 Shop Shopify is an **Available** Capell package in the **Capell Commerce** product group. It ships as `capell-app/shop-shopify` and extends these surfaces: shared.
 
 - Status: Available
-- Tier: paid
+- Tier: free
 - Bundle: commerce
 - Composer package: `capell-app/shop-shopify`
 - Namespace: `Capell\ShopShopify`

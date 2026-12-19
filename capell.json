@@ -6,7 +6,7 @@
     "launchStatus": "preview",
     "product": {
         "group": "Capell Commerce",
-        "tier": "premium",
+        "tier": "free",
         "bundle": "commerce"
     },
     "commands": {
@@ -113,10 +113,10 @@
         }
     ],
     "commercial": {
-        "proposedLicense": "paid",
+        "proposedLicense": "free",
         "requestedCertification": "first-party",
-        "supportPolicy": "priority",
-        "privateDocsRequested": true
+        "supportPolicy": "capell-first-party",
+        "privateDocsRequested": false
     },
     "marketplace": {
         "summary": "Import synced Shopify products into Shop drafts.",

@@ -7,7 +7,7 @@ Bring a product from your synced Shopify catalogue into Shop. Review the draft a
 Pick a Site linked to the target Store and the price list you want to use. Shop makes a draft with the same product name and its variant prices. A retry returns the existing draft and keeps any edits you made in Shop. The product stays a draft until you mark it ready to sell.
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/shop-shopify).
-- **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/shop-shopify).
+- **Licence:** Published under MIT in `composer.json`.
 - **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/shop ^1.0.10`, `capell-app/shopify-commerce ^1.1.5`, `lorisleiva/laravel-actions ^2.8`, `spatie/laravel-package-tools ^1.14.1`.
 - **Install:** `composer require capell-app/shop-shopify:@beta`.
 
